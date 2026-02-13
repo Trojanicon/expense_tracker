@@ -1,0 +1,1 @@
+print("expense tracker 1.0")
